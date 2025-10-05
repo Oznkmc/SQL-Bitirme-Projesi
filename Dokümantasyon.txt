@@ -1,0 +1,17 @@
+E-Ticaret Veritabanı Projesi Raporu
+Proje Amacı
+
+Bu proje, gerçek bir e-ticaret platformunu modelleyerek öğrencilerin SQL ve veritabanı tasarımı konularında pratik yapmasını hedeflemektedir. Projenin amacı, müşteri, ürün, kategori, satıcı ve sipariş gibi temel verileri yönetebilen ilişkisel bir sistem oluşturmak, aynı zamanda raporlama ve analiz sorgularıyla veri üzerinde anlamlı sonuçlar elde etmektir.
+
+Proje Geliştirme Süreci
+
+Proje sürecinde tablo oluşturma, veri ekleme, güncelleme ve silme işlemleriyle veritabanı yönetimi konusunda kendimi geliştirdim. JOIN yapılarıyla tablolar arasındaki ilişkileri kurarak bağlantılı sorgular geliştirdim ve bu sayede ilişkisel veri mantığını daha iyi kavradım. TRIGGER kullanarak stok miktarlarının sipariş sonrasında otomatik güncellenmesini sağladım; bu da veritabanı otomasyonlarını uygulama konusunda önemli bir deneyim kazandırdı.
+
+Ayrıca Primary Key ve Foreign Key yapılarıyla veri bütünlüğünü koruyarak güvenilir bir veritabanı modeli oluşturdum. Gruplama, alt sorgular ve sıralama işlemlerini kullanarak raporlama ve analiz sorgularında derinlemesine pratik yaptım. Veri tutarlılığını sağlamak için çeşitli kısıtlamalar (constraints) uyguladım ve hata ayıklama süreçleri sayesinde sorgu optimizasyonu ve mantıksal hata çözümü becerilerimi geliştirdim.
+
+Karşılaşılan Zorluklar ve Kazanımlar
+
+Proje sırasında özellikle trigger yazımı, tablo adlandırmaları ve safe mode güncellemeleri gibi konularda bazı hatalarla karşılaştım; ancak bu durum, SQL ortamını daha iyi anlamama ve hata çözümünde sistematik bir yaklaşım kazanmama yardımcı oldu. Ayrıca, “hiç sipariş vermemiş müşteriler”, “hiç satılmamış ürünler” veya “ortalamanın üzerinde sipariş tutarları” gibi senaryolar üzerinden çalışarak analitik düşünme ve veri yorumlama yeteneğimi pekiştirdim.
+
+
+Sonuç olarak, bu proje yalnızca teknik becerilerimi değil, aynı zamanda analitik düşünme ve problem çözme yeteneğimi de geliştirmeme katkı sağladı. SQL dilinin yalnızca veri ekleme ve sorgulama için değil, aynı zamanda veri analizi, bütünlük kontrolü ve otomasyon süreçlerinde de ne kadar güçlü bir araç olduğunu deneyimledim. Gerçek bir e-ticaret senaryosunu temel alarak hazırladığım bu veritabanı, ileride daha büyük ölçekli sistemler tasarlamak için sağlam bir temel oluşturdu. Bu süreç, hem yazılım geliştirme hem de veritabanı yönetimi alanında kariyer hedeflerime önemli bir adım oldu.
